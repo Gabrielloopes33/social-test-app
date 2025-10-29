@@ -1,49 +1,149 @@
-# 📱 Social Test
+# 🍳 SOCIAL TEST - Rede Social Culinária
 
-> Complete Flutter social media / reddit type app template with authentication, profiles, and monetization w/ subscriptions.
+> Aplicativo Flutter de rede social focado em culinária, permitindo que usuários compartilhem receitas, dicas, reviews e conquistas culinárias.
 
-<img width="1270" height="760" alt="BUILD" src="https://github.com/user-attachments/assets/6b944f45-fc53-4df6-8452-0f5e211e39c9" />
+## ✨ Funcionalidades
 
-## Features
+### 🎨 **Interface & Design**
+- 📱 Design System personalizado Material 3
+- 🎨 Paleta de cores azul/branco/cinza elegante
+- 🌓 Suporte a tema claro e escuro
+- 📐 Layout responsivo para web e mobile
 
-- 🔐 Authentication (Email, Google, Apple Sign-In)
-- 📱 Social platform with posts and comments  
-- 🛡️ Content moderation and user blocking
-- 💰 Subscription monetization with RevenueCat
-- 🏗️ Clean architecture with BLoC pattern
+### 🍳 **Sistema de Posts Culinários**
+- 📝 **8 Tipos de Posts:**
+  - � Receitas completas
+  - 💡 Dicas culinárias
+  - ⭐ Reviews de restaurantes
+  - 🏆 Conquistas pessoais
+  - ❓ Perguntas da comunidade
+  - ✨ Inspirações culinárias
+  - 🔪 Técnicas de cozinha
+  - 🥕 Ingredientes especiais
 
-## Screenshots
-<img width="2000" height="1000" alt="1" src="https://github.com/user-attachments/assets/c3e7c2ad-cd74-44dd-b393-571d5efe6f3c" />
-<img width="2000" height="1000" alt="2" src="https://github.com/user-attachments/assets/89ccdf7d-d28e-4d29-a209-af5b12375b77" />
+- 🏷️ Sistema de tags dinâmico
+- � Suporte para múltiplas imagens
+- ⚡ Interações (curtir, comentar, compartilhar, salvar)
+- � Metadados (dificuldade, tempo de preparo, porções)
 
-## Quick Start
+### 🚀 **Recursos Avançados**
+- 🎯 Página de onboarding animada
+- � Feed principal com posts interativos
+- ➕ Criação de posts com formulário completo
+- 🔥 5 posts de exemplo em português brasileiro
+- 🏗️ Arquitetura limpa com padrão BLoC
+- 🔐 Integração Firebase preparada
 
-1. **Clone and install**
-   ```bash
-   git clone https://github.com/mitchkoko/Social Test-template.git
-   cd Social Test-template
-   flutter pub get
-   ```
+## 🎯 Posts de Exemplo
 
-2. **Setup Firebase**
-   - Create project at [Firebase Console](https://console.firebase.google.com)
-   - Add your app
+O app inclui 5 posts populados para demonstração:
 
-3. **Run**
-   ```bash
-   flutter run
-   ```
+1. 🦐 **Risotto de Camarão** - Receita sofisticada
+2. 🥐 **Dicas de Massa Folhada** - Técnicas profissionais
+3. 🍞 **Pão de Fermentação Natural** - Conquista pessoal
+4. 🍣 **Review Restaurante Sushi** - Avaliação detalhada
+5. 🥥 **Leite de Coco Caseiro** - Ingrediente especial
 
-## Full Tutorial
+## 🚀 Início Rápido
 
-For complete setup instructions and video tutorials, visit:
+### 1. **Clone e Instale**
+```bash
+git clone https://github.com/Gabrielloopes33/social-test-app.git
+cd social-test-app
+flutter pub get
+```
 
-**[buildlaunchmonetize.app](https://buildlaunchmonetize.app)**
+### 2. **Execute o Projeto**
 
-## License
+**Para Web (Desenvolvimento rápido):**
+```bash
+flutter run -d chrome
+```
 
-MIT License - see [LICENSE](LICENSE) file
+**Para Android:**
+```bash
+flutter run
+```
+
+**Para Windows:**
+```bash
+flutter run -d windows
+```
+
+### 3. **Configuração Firebase (Opcional)**
+O app funciona com dados mock, mas para produção:
+- Crie um projeto no [Firebase Console](https://console.firebase.google.com)
+- Configure Authentication e Firestore
+- Substitua os arquivos de configuração
+
+## 🛠️ Tecnologias Utilizadas
+
+- **Framework:** Flutter 3.x
+- **Linguagem:** Dart
+- **Design System:** Material 3
+- **Gerenciamento de Estado:** BLoC/Cubit
+- **Banco de Dados:** Firebase Firestore (preparado)
+- **Autenticação:** Firebase Auth (preparado)
+- **Fontes:** Google Fonts (Inter)
+- **Ícones:** Material Icons
+
+## 📱 Plataformas Suportadas
+
+- ✅ **Android** (API 21+)
+- ✅ **iOS** (iOS 12+) 
+- ✅ **Web** (Chrome, Firefox, Safari)
+- ✅ **Windows** (Windows 10+)
+- ✅ **macOS** (macOS 10.14+)
+- ✅ **Linux** (Ubuntu 18.04+)
+
+## 🏗️ Estrutura do Projeto
+
+```
+lib/
+├── components/          # Widgets reutilizáveis
+├── features/           # Funcionalidades por módulo
+│   ├── auth/          # Autenticação
+│   ├── posts/         # Sistema de posts
+│   ├── onboarding/    # Tela de boas-vindas
+│   └── specialists/   # Tela principal
+├── themes/            # Sistema de temas
+└── main.dart          # Ponto de entrada
+```
+
+## 🎨 Capturas de Tela
+
+*Em breve - Screenshots do app funcionando*
+
+## 🤝 Contribuindo
+
+1. Fork o projeto
+2. Crie uma branch para sua feature (`git checkout -b feature/AmazingFeature`)
+3. Commit suas mudanças (`git commit -m 'Add some AmazingFeature'`)
+4. Push para a branch (`git push origin feature/AmazingFeature`)
+5. Abra um Pull Request
+
+## 📋 Roadmap
+
+- [ ] Sistema de comentários em posts
+- [ ] Notificações push
+- [ ] Sistema de seguir usuários
+- [ ] Busca avançada por ingredientes
+- [ ] Modo offline
+- [ ] Compartilhamento para redes sociais
+- [ ] Sistema de favoritos
+- [ ] Chat entre usuários
+
+## 📄 Licença
+
+Este projeto está licenciado sob a Licença MIT - veja o arquivo [LICENSE](LICENSE) para detalhes.
+
+## 👨‍💻 Autor
+
+**Gabriel Lopes**
+- GitHub: [@Gabrielloopes33](https://github.com/Gabrielloopes33)
 
 ---
 
-❤️ Created by [Mitch Koko](https://youtube.com/mitchkoko)
+⭐ **Se este projeto foi útil, considere dar uma estrela!** ⭐
+
+🍳 **Bom apetite e happy coding!** 🍳
