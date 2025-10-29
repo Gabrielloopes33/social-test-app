@@ -1,4 +1,4 @@
-# 📱 Moonbase
+# 📱 Social Test
 
 > Complete Flutter social media / reddit type app template with authentication, profiles, and monetization w/ subscriptions.
 
@@ -20,8 +20,8 @@
 
 1. **Clone and install**
    ```bash
-   git clone https://github.com/mitchkoko/moonbase-template.git
-   cd moonbase-template
+   git clone https://github.com/mitchkoko/Social Test-template.git
+   cd Social Test-template
    flutter pub get
    ```
 

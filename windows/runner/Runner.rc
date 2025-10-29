@@ -90,12 +90,12 @@ BEGIN
         BLOCK "040904e4"
         BEGIN
             VALUE "CompanyName", "com.example" "\0"
-            VALUE "FileDescription", "moonbase" "\0"
+            VALUE "FileDescription", "Social Test" "\0"
             VALUE "FileVersion", VERSION_AS_STRING "\0"
-            VALUE "InternalName", "moonbase" "\0"
+            VALUE "InternalName", "Social Test" "\0"
             VALUE "LegalCopyright", "Copyright (C) 2025 com.example. All rights reserved." "\0"
-            VALUE "OriginalFilename", "moonbase.exe" "\0"
-            VALUE "ProductName", "moonbase" "\0"
+            VALUE "OriginalFilename", "Social Test.exe" "\0"
+            VALUE "ProductName", "Social Test" "\0"
             VALUE "ProductVersion", VERSION_AS_STRING "\0"
         END
     END

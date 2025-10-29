@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "882940060068",
+    "project_id": "social-test-5247b",
+    "storage_bucket": "social-test-5247b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:882940060068:android:72bc333cba7c513564e131",
+        "android_client_info": {
+          "package_name": "com.example.social_test"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDi1d0l64o3FoeOtmE35Yoc6LoAXiDZPcI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

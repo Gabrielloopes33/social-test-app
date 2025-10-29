@@ -51,7 +51,7 @@ class WelcomePage extends StatelessWidget {
 
                       // Title
                       Text(
-                        "Moonbase",
+                        "Social Test",
                         style: TextStyle(
                           fontSize: 32,
                           fontWeight: FontWeight.w700,

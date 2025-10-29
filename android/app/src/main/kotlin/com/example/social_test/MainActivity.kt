@@ -1,4 +1,4 @@
-package com.example.moonbase
+package com.example.social_test
 
 import io.flutter.embedding.android.FlutterActivity
 

@@ -1,6 +1,6 @@
 {
-    "name": "moonbase",
-    "short_name": "moonbase",
+    "name": "Social Test",
+    "short_name": "Social Test",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",

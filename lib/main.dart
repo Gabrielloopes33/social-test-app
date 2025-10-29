@@ -1,7 +1,8 @@
-import 'package:firebase_core/firebase_core.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'components/welcome_page.dart';
+import 'package:firebase_core/firebase_core.dart';
+import 'firebase_options.dart';
+import 'features/onboarding/onboarding_page.dart';
 import 'features/auth/data/firebase_auth_repo.dart';
 import 'features/auth/presentation/components/loading.dart';
 import 'features/auth/presentation/cubits/auth_cubit.dart';
@@ -16,8 +17,7 @@ import 'features/subscriptions/data/revenuecat_constants.dart';
 import 'features/subscriptions/data/revenuecat_service.dart';
 import 'features/subscriptions/presentation/cubits/offerings_cubit.dart';
 import 'features/subscriptions/presentation/cubits/subscription_cubit.dart';
-import 'themes/dark_mode.dart';
-import 'themes/light_mode.dart';
+import 'themes/social_test_theme.dart';
 
 // =====================================================
 // MAIN ENTRY POINT - START HERE!
@@ -37,11 +37,12 @@ void main() async {
 
   bool firebaseInitialized = false;
   try {
-    // 🔥 UNCOMMENT THESE TWO LINES AFTER FIREBASE SETUP:
-    // await Firebase.initializeApp(options: DefaultFirebaseOptions.currentPlatform);
-    // firebaseInitialized = true;
+    // 🔥 Firebase setup with demo configuration:
+    await Firebase.initializeApp(options: DefaultFirebaseOptions.currentPlatform);
+    firebaseInitialized = true;
+    print("✅ Firebase initialized successfully!");
   } catch (e) {
-    print("ℹ️  Firebase not connected yet - showing welcome page");
+    print("ℹ️  Firebase not connected yet - showing welcome page: $e");
     firebaseInitialized = false;
   }
 
@@ -73,14 +74,14 @@ class MyApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
-      title: 'Moonbase',
-      theme: lightMode,
-      darkTheme: darkMode,
+      title: 'SOCIAL TEST',
+      theme: SocialTestTheme.lightTheme,
+      darkTheme: SocialTestTheme.darkTheme,
 
       // ROUTING LOGIC:
       // If Firebase is connected → Full app with authentication
-      // If Firebase is NOT connected → Welcome page with setup instructions
-      home: firebaseEnabled ? _buildFullApp() : const WelcomePage(),
+      // If Firebase is NOT connected → Show onboarding for SOCIAL TEST
+      home: firebaseEnabled ? _buildFullApp() : const OnboardingPage(),
     );
   }
 

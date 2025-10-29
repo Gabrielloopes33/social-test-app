@@ -246,7 +246,7 @@ class _HomePageState extends State<HomePage>
     return Scaffold(
       // APP BAR
       appBar: AppBar(
-        title: const Text("Moonbase"),
+        title: const Text("Social Test"),
         foregroundColor: Theme.of(context).colorScheme.primary,
         bottom: TabBar(
           controller: _tabController,
